@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Earn With Sourav</title>
+<style>
+:root{--a:#2878DB;--c:#14B8C4;--p:#142A50;--bg:#F4F7FB;--cd:#fff;--tx:#172033;--mu:#64748b;--bd:#e2e8f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1220;--cd:#131c2e;--tx:#e8eef8;--mu:#93a3bb;--bd:#22304a}}
+:root[data-theme=dark]{--bg:#0b1220;--cd:#131c2e;--tx:#e8eef8;--mu:#93a3bb;--bd:#22304a}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--tx);font-family:"Noto Sans Bengali",system-ui,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}button,input{font:inherit}.w{max-width:1120px;margin:auto;padding:0 16px}
+header{background:var(--cd);border-bottom:1px solid var(--bd);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+.top{display:flex;align-items:center;gap:8px;padding:10px 0}.logo{font-weight:800;font-size:22px;color:var(--a);cursor:pointer;display:flex;gap:8px;align-items:center}.logo i{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--a),var(--c))}
+.sp{flex:1}.btn{border:0;background:var(--a);color:#fff;padding:8px 16px;border-radius:99px;cursor:pointer;font-weight:600;display:inline-block}.btn.g{background:var(--bd);color:var(--tx)}
+.dn{display:flex;gap:4px}.dn a{padding:6px 14px;border-radius:99px;cursor:pointer;font-size:14px}.dn a:hover{background:var(--a);color:#fff}
+.hero{background:linear-gradient(135deg,var(--p),var(--a) 70%,var(--c));color:#fff;border-radius:20px;padding:34px 26px;margin:20px 0}.hero h1{margin:0 0 6px;font-size:clamp(24px,4vw,40px);line-height:1.3}
+.chs{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.chs a{background:#fff2;border:1px solid #fff5;padding:10px 18px;border-radius:14px;font-weight:700;cursor:pointer}
+.lay{display:grid;grid-template-columns:1fr 300px;gap:20px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:14px;overflow:hidden;cursor:pointer;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 10px 28px #0002}
+.th{aspect-ratio:16/9;background:linear-gradient(135deg,var(--p),var(--a),var(--c));background-size:cover;background-position:center;display:flex;align-items:center;justify-content:center;color:#fff;font-size:34px}
+.cb{padding:12px 14px}.cb h3{margin:4px 0;font-size:17px;line-height:1.45}.m{font-size:12px;color:var(--mu)}.tag{background:var(--c);color:#04222a;font-size:11px;font-weight:700;padding:1px 10px;border-radius:99px}
+.box{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:16px}.box h4{margin:0 0 8px;border-left:4px solid var(--c);padding-left:8px}.box input{width:100%;padding:9px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:3px 0}
+h2.s{margin:26px 0 12px}
+article{background:var(--cd);border:1px solid var(--bd);border-radius:14px;padding:22px}article h1{line-height:1.35;margin:.3em 0}article h2{margin:1.4em 0 .3em;color:var(--a)}article p{margin:.7em 0}
+.vid{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;background:#000;display:block}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.bar .btn{padding:5px 12px;font-size:13px}
+.toc{background:var(--bg);border-radius:12px;padding:10px 16px;margin:12px 0}.toc a{display:block;color:var(--a);font-size:14px}
+.ad{border:1px dashed var(--mu);color:var(--mu);text-align:center;padding:20px;margin:18px 0;border-radius:12px;font-size:12px;min-height:90px;overflow:hidden}
+.sub{background:linear-gradient(135deg,var(--p),var(--a));color:#fff;border-radius:14px;padding:18px;margin:20px 0}
+.prog{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;background:var(--c);z-index:50;width:0}
+footer{background:var(--p);color:#cbd5e1;margin-top:30px;padding:28px 0 30px;font-size:14px}
+.mb{display:none;position:fixed;left:0;right:0;bottom:0;background:var(--cd);border-top:1px solid var(--bd);z-index:30;padding:6px 0 calc(6px + env(safe-area-inset-bottom,0px));justify-content:space-around}.mb a{text-align:center;font-size:11px;cursor:pointer;padding:2px 10px}.mb b{display:block;font-size:20px}
+@media(max-width:820px){.lay{grid-template-columns:1fr}.dn{display:none}.mb{display:flex}}
+header{backdrop-filter:blur(14px);background:color-mix(in srgb,var(--cd) 85%,transparent)}.hero{position:relative;overflow:hidden}.hero::before{content:"";position:absolute;width:320px;height:320px;right:-80px;top:-110px;background:radial-gradient(#14B8C4aa,transparent 70%);animation:fl 8s ease-in-out infinite alternate}@keyframes fl{to{transform:translate(-50px,50px)}}.hero>*{position:relative}
+#ov{display:none;position:fixed;inset:0;background:#0007;z-index:60}#dw{position:fixed;top:0;left:0;bottom:0;width:min(330px,88vw);background:var(--cd);z-index:70;transform:translateX(-105%);transition:.25s;overflow-y:auto;padding:calc(14px + env(safe-area-inset-top,0px)) 14px 30px}#dw.o{transform:none}
+#dw a{display:block;padding:9px 12px;border-radius:10px;cursor:pointer}#dw a:hover{background:var(--a);color:#fff}#dw h5{margin:16px 0 4px;color:var(--mu);font-size:12px;letter-spacing:.08em}#dw input{width:100%;padding:9px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:18px}.r2{display:flex;gap:8px}.r2 .btn{flex:1}
+
+body{background:radial-gradient(900px 400px at 85% -100px,#14B8C422,transparent),var(--bg)}
+.grid>.card:first-child{grid-column:span 2}.grid>.card:first-child .th{aspect-ratio:21/9}.grid>.card:first-child h3{font-size:21px}
+@media(max-width:600px){.grid>.card:first-child{grid-column:auto}}
+h2.s{display:inline-block;background:linear-gradient(90deg,var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:26px;border-bottom:3px solid var(--c);padding-bottom:2px}
+article{box-shadow:0 12px 40px #14264a14}article p{font-size:1.06em;line-height:1.95}article h2{border-left:4px solid var(--c);padding-left:10px;font-size:1.35em}
+.card .th{transition:.4s}.card:hover .th{filter:brightness(1.1) saturate(1.2)}.tag{letter-spacing:.02em}
+.ad{background:repeating-linear-gradient(45deg,transparent 0 10px,#8881 10px 20px)}
+footer a{color:#fff;text-decoration:underline;margin-right:10px}
+.gt{position:fixed;inset:0;z-index:200;background:linear-gradient(135deg,#142A50,#2878DB 60%,#14B8C4);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}.gb{background:var(--cd);color:var(--tx);border-radius:22px;padding:28px;max-width:440px;width:100%;text-align:center;box-shadow:0 20px 60px #0006}.gb .btn{margin:4px}.gb input{width:100%;padding:10px;margin:4px 0;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx)}
+</style></head><body>
+<div class="prog" id="pr"></div>
+<header><div class="w"><div class="top"><button class="btn g" style="font-size:20px;padding:4px 14px" onclick="dr(1)" aria-label="menu">⋮</button><div class="logo" onclick="go('')"><i></i><span id="nm"></span></div><div class="sp"></div>
+<div class="dn"><a onclick="go('')">হোম</a><a onclick="go('ch-0')" id="n0"></a><a onclick="go('ch-1')" id="n1"></a><a onclick="go('saved')">সেভ</a></div>
+<button class="btn g" onclick="lg=lg=='bn'?'en':'bn';R()">বাং/EN</button><button class="btn g" onclick="th()">◐</button></div></div></header>
+<div id="ov" onclick="dr(0)"></div><aside id="dw"></aside>
+<main class="w" id="app"></main>
+<footer><div class="w">© 2026 <b id="fn2"></b> · <a href="#pg-privacy">Privacy</a><a href="#pg-terms">Terms</a><a href="#pg-contact">Contact</a><a href="#pg-advertise">Advertise</a></div></footer>
+<div id="gt"></div><div id="gt2"></div>
+<script>
+const L=k=>{try{return localStorage.getItem(k)}catch(e){return null}},S=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const seed={name:'Earn With Sourav',ch:[{n:'Earn With Sourav',u:'https://youtube.com/@earnwithsourav'},{n:'Sourav Online Tips',u:'https://youtube.com/@souravonlinetips'}],ads:{},
+posts:[]};
+let D=seed,lg=L('lg')||'bn',saved=JSON.parse(L('bk')||'[]');
+const T=p=>lg=='en'&&p.en?p.en:p.bn,B=p=>lg=='en'&&p.e?p.e:p.b,wc=t=>t.split(/\s+/).filter(Boolean).length;
+const go=h=>{location.hash=h;R()},app=document.getElementById('app'),yt=u=>((u||'').match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/)||[])[1];
+function th(){const d=document.documentElement,n=(d.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))=='dark'?'light':'dark';d.dataset.theme=n;S('th',n)}
+const slot=s=>`<div class="ad" data-s="${s}">Ad · ${s}</div>`;
+const card=p=>`<div class="card" onclick="go('p-${p.id}')"><div class="th" style="${yt(p.v)?`background-image:url(https://i.ytimg.com/vi/${yt(p.v)}/hqdefault.jpg)`:''}">${yt(p.v)?'▶':'✦'}</div><div class="cb"><span class="tag">${D.ch[p.ch].n}</span><h3>${T(p)}</h3><div class="m">${p.d} · ${Math.max(1,Math.round(wc(B(p))/180))} মিনিট</div></div></div>`;
+function calc(){return`<div class="box"><h4>💰 ইনকাম ক্যালকুলেটর</h4><div class="m">মাসিক ভিউ × RPM ÷ ১০০০</div><input id="cv" type="number" placeholder="মাসিক ভিউ" oninput="cr()"><input id="cp" type="number" placeholder="RPM ($)" oninput="cr()"><b id="co">$0</b></div>`}
+function cr(){co.textContent='$'+((+cv.value||0)*(+cp.value||0)/1000).toFixed(2)}
+function side(){return`${slot('side')}${calc()}<div class="box"><h4>সাবস্ক্রাইব</h4>${D.ch.map(c=>`<a class="btn" style="display:block;margin:6px 0;text-align:center" href="${c.u}" target="_blank" rel="noopener">▶ ${c.n}</a>`).join('')}</div>`}
+function home(list,title){return`${title?'':`<div class="hero"><h1>${D.name}</h1><div>অনলাইন ইনকাম, ইউটিউব ও ডিজিটাল দক্ষতা — ভিডিও + বিস্তারিত আর্টিকেল</div><div class="chs">${D.ch.map((c,i)=>`<a onclick="go('ch-${i}')">▶ ${c.n}</a>`).join('')}</div></div>`}${slot('top')}<div class="lay"><div><h2 class="s">${title||'সর্বশেষ'}</h2><div class="grid">${list.map(card).join('')||'<p>কিছু নেই</p>'}</div></div><div>${side()}</div></div>`}
+function art(t){const h=[],toc=[];let n=0;t.split('\n').filter(x=>x.trim()).forEach(x=>{if(x.startsWith('## ')){h.push(`<h2 id="h${toc.length}">${x.slice(3)}</h2>`);toc.push(x.slice(3))}else{n++;h.push(`<p>${x.startsWith('- ')?'• '+x.slice(2):x}</p>`);if(n==3)h.push(slot('mid1'));if(n==7)h.push(slot('mid2'))}});return{h:h.join(''),toc}}
+function post(id){const p=D.posts.find(x=>x.id==id);if(!p)return home(D.posts);const a=art(B(p)),v=yt(p.v),c=D.ch[p.ch],u=encodeURIComponent(location.href);document.title=T(p);
+return`<div class="lay" style="margin-top:20px"><div>${emb(p.v)}
+<article><span class="tag">${c.n}</span><h1>${T(p)}</h1><div class="m">${p.d} · ${wc(B(p))} শব্দ</div>${p.ds?`<p style="font-size:1.1em;color:var(--mu)">${p.ds}</p>`:''}<div>${(p.tg||[]).map(t=>`<a class="tag" onclick="go('s-'+encodeURIComponent('${t}'))">#${t}</a> `).join('')}</div>
+<div class="bar"><button class="btn g" onclick="bk('${p.id}')">🔖 সেভ</button><button class="btn g" onclick="dl('${p.id}')">⬇ ডাউনলোড</button><button class="btn g" onclick="fs(1)">A+</button><button class="btn g" onclick="fs(-1)">A−</button><button class="btn g" onclick="tts()">🔊 শুনুন</button><a class="btn g" target="_blank" href="https://wa.me/?text=${u}">WhatsApp</a><a class="btn g" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=${u}">Facebook</a></div>
+${a.toc.length?`<div class="toc"><b>সূচিপত্র</b>${a.toc.map((t,i)=>`<a href="#" onclick="document.getElementById('h${i}').scrollIntoView({behavior:'smooth'});return false">${t}</a>`).join('')}</div>`:''}
+<div id="ab">${a.h}</div>${slot('bottom')}
+<div class="sub"><b>এমন আরও ভিডিও পেতে সাবস্ক্রাইব করুন</b><br><a class="btn" style="background:#fff;color:var(--p);margin-top:8px" href="${c.u}" target="_blank" rel="noopener">▶ ${c.n}</a></div></article>
+<h2 class="s">আরও পড়ুন</h2><div class="grid">${D.posts.filter(x=>x.id!=id).slice(0,3).map(card).join('')}</div></div><div>${side()}</div></div>`}
+let fz=17;function fs(d){fz+=d;document.getElementById('ab').style.fontSize=fz+'px'}
+function tts(){const s=speechSynthesis;if(s.speaking){s.cancel();return}const u=new SpeechSynthesisUtterance(document.getElementById('ab').innerText);u.lang=lg=='bn'?'bn-BD':'en-US';s.speak(u)}
+function bk(id){saved=saved.includes(id)?saved.filter(x=>x!=id):[...saved,id];S('bk',JSON.stringify(saved))}
+function imp(){return`<div class="box" style="margin-top:20px"><h4>Admin থেকে JSON পেস্ট করুন</h4><textarea id="ij" rows=8 style="width:100%"></textarea><button class="btn" onclick="try{D=JSON.parse(ij.value);S('sv',ij.value);go('')}catch(e){ij.value='Invalid JSON'}">Import</button></div>`}
+function R(){S('lg',lg);document.documentElement.lang=lg;nm.textContent=D.name;fn2.textContent=D.name;n0.textContent=D.ch[0].n;n1.textContent=D.ch[1].n;document.title=D.name;
+const h=location.hash.slice(1);let o;
+if(h.startsWith('p-'))o=post(h.slice(2));else if(h.startsWith('ch-')){const i=+h.slice(3);o=home(D.posts.filter(p=>p.ch==i),D.ch[i].n)}else if(h=='saved')o=home(D.posts.filter(p=>saved.includes(p.id)),'🔖 সেভ করা');else if(h=='import')o=imp();else if(h.startsWith('pg-'))o=pg(h.slice(3));else if(h.startsWith('s-')){const q=decodeURIComponent(h.slice(2)).toLowerCase();o=home(D.posts.filter(p=>(p.bn+p.en+(p.tg||[]).join()).toLowerCase().includes(q)),'🔍 '+q)}else o=home(D.posts);
+app.innerHTML=o;dw.innerHTML=menu();dr(0);scrollTo(0,0);seoR(h);
+document.querySelectorAll('.ad[data-s]').forEach(e=>{const c=(D.ads||{})[e.dataset.s];if(c){e.textContent='';e.appendChild(document.createRange().createContextualFragment(c))}})}
+const dr=o=>{dw.classList.toggle('o',!!o);ov.style.display=o?'block':'none'};let bz=16;const gf=d=>{bz+=d;document.body.style.fontSize=bz+'px'};
+function menu(){const i=(a,t)=>`<a onclick="go('${a}')">${t}</a>`;return`<div class="dh"><b>${D.name}</b><button class="btn g" onclick="dr(0)">✕</button></div><input placeholder="🔍 খুঁজুন…" onkeydown="if(event.key=='Enter')go('s-'+this.value)"><h5>যাওয়া-আসা</h5><div class="r2"><button class="btn g" onclick="history.back()">← পিছনে</button><button class="btn g" onclick="history.forward()">সামনে →</button></div><h5>নেভিগেশন</h5>${i('','🏠 হোম')}${D.ch.map((c,k)=>i('ch-'+k,'▶ '+c.n)).join('')}${i('saved','🔖 সেভ করা পোস্ট')}<h5>চ্যানেল সাবস্ক্রাইব</h5>${D.ch.map(c=>`<a href="${c.u}" target="_blank" rel="noopener">↗ ${c.n}</a>`).join('')}<h5>নিয়ন্ত্রণ</h5><a onclick="th()">◐ ডার্ক / লাইট</a><a onclick="lg=lg=='bn'?'en':'bn';R()">🌐 ভাষা: ${lg=='bn'?'বাংলা → EN':'EN → বাংলা'}</a><a onclick="gf(1)">A+ লেখা বড়</a><a onclick="gf(-1)">A− লেখা ছোট</a><a onclick="window.Notification&&Notification.requestPermission()">🔔 নোটিফিকেশন চালু</a><a onclick="scrollTo({top:0,behavior:'smooth'});dr(0)">⬆ উপরে যান</a><h5>পেজ</h5>${i('pg-about','ℹ️ আমাদের সম্পর্কে')}${i('pg-contact','✉️ যোগাযোগ')}${i('pg-advertise','📢 বিজ্ঞাপন')}${i('pg-privacy','🔒 গোপনীয়তা নীতি')}${i('pg-terms','📄 শর্তাবলি')}`}
+function pg(k){const t={about:'আমাদের সম্পর্কে',contact:'যোগাযোগ',advertise:'বিজ্ঞাপন',privacy:'গোপনীয়তা নীতি',terms:'শর্তাবলি'}[k]||k;return`<article style="margin-top:20px"><h1>${t}</h1><p>${D.name} — ইউটিউব ভিডিও থেকে তৈরি অনলাইন ইনকাম ও ডিজিটাল দক্ষতার ব্লগ। এই পেজের বিস্তারিত লেখা প্রকাশের আগে যোগ করুন।</p>${slot('bottom')}</article>`}
+function seo(t,d,j){document.title=t;const mk=(q,f)=>{let e=document.querySelector(q);if(!e){e=document.createElement('meta');f(e);document.head.appendChild(e)}return e};
+mk('meta[name=description]',e=>e.name='description').content=d;
+[['og:title',t],['og:description',d],['og:type',j?'article':'website'],['og:site_name',D.name]].forEach(([k,v])=>mk(`meta[property="${k}"]`,e=>e.setAttribute('property',k)).content=v);
+let c=document.querySelector('link[rel=canonical]');if(!c){c=document.createElement('link');c.rel='canonical';document.head.appendChild(c)}c.href=location.href.split('#')[0]+location.hash;
+let l=document.getElementById('ld');if(!l){l=document.createElement('script');l.id='ld';l.type='application/ld+json';document.head.appendChild(l)}l.textContent=j?JSON.stringify(j):''}
+function seoR(h){const p=h.startsWith('p-')&&D.posts.find(x=>x.id==h.slice(2));
+if(p){const v=yt(p.v);seo(T(p)+' | '+D.name,p.ds||B(p).slice(0,150),{'@context':'https://schema.org','@type':'Article',headline:T(p),description:p.ds||'',datePublished:p.d,inLanguage:lg,keywords:(p.tg||[]).join(', '),image:v?`https://i.ytimg.com/vi/${v}/hqdefault.jpg`:undefined,author:{'@type':'Person',name:D.name},publisher:{'@type':'Organization',name:D.name},articleBody:B(p).slice(0,5000)})}
+else if(h.startsWith('ch-')){const c=D.ch[+h.slice(3)];seo(c.n+' — ভিডিও ও আর্টিকেল | '+D.name,c.n+' চ্যানেলের ভিডিও থেকে তৈরি বিস্তারিত বাংলা আর্টিকেল।')}
+else if(h.startsWith('pg-'))seo(h.slice(3)+' | '+D.name,D.name+' — '+h.slice(3))
+else seo(D.name+' — অনলাইন ইনকাম, ইউটিউব ও ডিজিটাল দক্ষতা','অনলাইন ইনকামের ভিডিও ও বিস্তারিত বাংলা আর্টিকেল — '+D.ch.map(c=>c.n).join(' ও '))}
+function emb(u){u=u||'';const y=yt(u);let s='';
+if(y)s=`https://www.youtube-nocookie.com/embed/${y}?rel=0&playsinline=1`;
+else if(/facebook\.com|fb\.watch/.test(u))s=`https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(u)}&show_text=false`;
+else if(/instagram\.com/.test(u))s=u.split('?')[0].replace(/\/?$/,'/')+'embed';
+else if(/tiktok\.com\/.*video\/\d+/.test(u))s='https://www.tiktok.com/embed/v2/'+u.match(/video\/(\d+)/)[1];
+return s?`<iframe class="vid" src="${s}" allow="accelerometer;autoplay;clipboard-write;encrypted-media;picture-in-picture;fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><p class="m"><a href="${u}" target="_blank" rel="noopener">▶ ভিডিও না চললে মূল লিংকে দেখুন</a></p>`:'<div class="th vid" style="font-size:40px">▶</div>'}
+function setS(x){Object.assign(D,x);R();gate()}function setP(p){D.posts=p;R()}
+function gate(){const g=document.getElementById('gt');if(!window.Notification||Notification.permission=='granted'){g.innerHTML='';return}const dn=Notification.permission=='denied';
+g.innerHTML=`<div class="gt"><div class="gb"><h1 style="margin:0">👋 স্বাগতম!</h1><p>${D.welcome||'আমাদের ভিডিও ও বিস্তারিত আর্টিকেল পড়তে আপনাকে স্বাগতম।'}</p><p><b>আমাদের চ্যানেল সাবস্ক্রাইব করুন</b></p>${D.ch.map(c=>`<a class="btn" href="${c.u}" target="_blank" rel="noopener">▶ ${c.n}</a>`).join('')}<hr style="border:0;border-top:1px solid var(--bd);margin:18px 0"><p class="m">${dn?'নোটিফিকেশন ব্লক করা আছে। ব্রাউজারের ঠিকানা-বারের 🔒 আইকনে ক্লিক করে Notifications → Allow দিন, তারপর নিচের বাটন চাপুন।':'সাইট ব্যবহার করতে নোটিফিকেশন Allow করা আবশ্যক।'}</p><button class="btn" onclick="Notification.requestPermission().then(gate)">🔔 ${dn?'আবার চেষ্টা করুন':'নোটিফিকেশন Allow করুন'}</button></div></div>`}
+function dl(id){if(!window.fbUser){authBox();return}const p=D.posts.find(x=>x.id==id);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([T(p)+'\n\n'+B(p)],{type:'text/plain;charset=utf-8'}));a.download=id+'.txt';a.click()}
+function authBox(m){document.getElementById('gt2').innerHTML=`<div class="gt" style="z-index:150" onclick="if(event.target==this)this.innerHTML=''"><div class="gb"><h2 style="margin-top:0">ডাউনলোড করতে লগইন / রেজিস্ট্রেশন</h2><input id="ae" type="email" placeholder="ইমেইল"><input id="apw" type="password" placeholder="পাসওয়ার্ড (৬+ অক্ষর)"><div id="amsg" class="m">${m||''}</div><button class="btn" onclick="doAuth('login')">লগইন</button><button class="btn g" onclick="doAuth('reg')">রেজিস্ট্রেশন</button><br><button class="btn g" onclick="doAuth('google')">Google দিয়ে</button></div></div>`}
+async function doAuth(k){try{if(k=='google')await fbAuth.google();else await fbAuth[k](ae.value,apw.value);document.getElementById('gt2').innerHTML='';alert&&0}catch(x){amsg.textContent='❌ '+(x.code||x.message)}}
+addEventListener('hashchange',R);addEventListener('scroll',()=>{pr.style.width=scrollY/(document.body.scrollHeight-innerHeight||1)*100+'%'});
+if(L('th'))document.documentElement.dataset.theme=L('th');R();gate();
+</script><script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.4/firebase-app.js";
+import {getAuth,onAuthStateChanged,createUserWithEmailAndPassword,signInWithEmailAndPassword,GoogleAuthProvider,signInWithPopup} from "https://www.gstatic.com/firebasejs/10.12.4/firebase-auth.js";
+import {getFirestore,doc,onSnapshot,collection,query,orderBy} from "https://www.gstatic.com/firebasejs/10.12.4/firebase-firestore.js";
+import {getAnalytics} from "https://www.gstatic.com/firebasejs/10.12.4/firebase-analytics.js";
+const app=initializeApp({apiKey:"AIzaSyDbDnU34J_rYTcyhEUUzAh6lmft84YMCx4",authDomain:"f24boost-2.firebaseapp.com",databaseURL:"https://f24boost-2-default-rtdb.firebaseio.com",projectId:"f24boost-2",storageBucket:"f24boost-2.firebasestorage.app",messagingSenderId:"56763148795",appId:"1:56763148795:web:3a3fa91b6c304978dac35e",measurementId:"G-QKKERYRC91"});try{getAnalytics(app)}catch(e){}
+const au=getAuth(app),db=getFirestore(app);
+window.fbAuth={login:(e,p)=>signInWithEmailAndPassword(au,e,p),reg:(e,p)=>createUserWithEmailAndPassword(au,e,p),google:()=>signInWithPopup(au,new GoogleAuthProvider())};
+onAuthStateChanged(au,u=>{window.fbUser=u});
+onSnapshot(doc(db,'settings','site'),s=>{if(s.exists())setS(s.data())});
+let first=true;
+onSnapshot(query(collection(db,'posts'),orderBy('ts','desc')),q=>{if(!first&&window.Notification&&Notification.permission=='granted')q.docChanges().forEach(c=>{if(c.type=='added')new Notification(c.doc.data().bn||'নতুন পোস্ট')});first=false;setP(q.docs.map(d=>({...d.data(),id:d.id})))});
+</script>
+</body></html>
